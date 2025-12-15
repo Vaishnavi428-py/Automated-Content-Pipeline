@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.venv
+video_env/ # Ignore the whole virtual environment folder
+
+# Ignore generated output files
+output/
+
+# Ignore sensitive files (if they exist)
+*.env
+*.key
